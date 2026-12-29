@@ -40,3 +40,4 @@ crispy-bootstrap5
 openpyxl
 py7zr
 geoip2
+six
